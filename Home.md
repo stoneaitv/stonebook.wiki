@@ -8,3 +8,8 @@ Welcome to the stonebook wiki!
 
 ***
 <img width="969" height="840" alt="image" src="https://github.com/user-attachments/assets/1f4c2630-31d5-4473-adee-f064cc948cdf" />
+
+
+***
+
+<img width="1260" height="827" alt="image" src="https://github.com/user-attachments/assets/c7198bcb-0b72-4e4f-8e93-a3702b10c9a7" />
