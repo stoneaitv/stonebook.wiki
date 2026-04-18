@@ -11,5 +11,5 @@ Welcome to the stonebook wiki!
 
 
 ***
+<img width="1243" height="829" alt="image" src="https://github.com/user-attachments/assets/61dd0baf-aa85-429e-a178-25064b6b2cbe" />
 
-<img width="1260" height="827" alt="image" src="https://github.com/user-attachments/assets/c7198bcb-0b72-4e4f-8e93-a3702b10c9a7" />
