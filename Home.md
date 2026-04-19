@@ -1,5 +1,7 @@
 Welcome to the stonebook wiki!
 
+https://blog.naver.com/goldbugsuk/224256939421
+
 <img width="921" height="247" alt="image" src="https://github.com/user-attachments/assets/4358d2b2-0e41-42f6-9ef1-990e542aed7a" />
 
 ***
